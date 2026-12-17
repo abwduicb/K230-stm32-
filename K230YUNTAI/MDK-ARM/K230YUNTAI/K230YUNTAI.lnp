@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"k230yuntai\startup_stm32f103xb.o"
+"k230yuntai\main.o"
+"k230yuntai\gpio.o"
+"k230yuntai\tim.o"
+"k230yuntai\usart.o"
+"k230yuntai\stm32f1xx_it.o"
+"k230yuntai\stm32f1xx_hal_msp.o"
+"k230yuntai\stm32f1xx_hal_gpio_ex.o"
+"k230yuntai\stm32f1xx_hal_tim.o"
+"k230yuntai\stm32f1xx_hal_tim_ex.o"
+"k230yuntai\stm32f1xx_hal.o"
+"k230yuntai\stm32f1xx_hal_rcc.o"
+"k230yuntai\stm32f1xx_hal_rcc_ex.o"
+"k230yuntai\stm32f1xx_hal_gpio.o"
+"k230yuntai\stm32f1xx_hal_dma.o"
+"k230yuntai\stm32f1xx_hal_cortex.o"
+"k230yuntai\stm32f1xx_hal_pwr.o"
+"k230yuntai\stm32f1xx_hal_flash.o"
+"k230yuntai\stm32f1xx_hal_flash_ex.o"
+"k230yuntai\stm32f1xx_hal_exti.o"
+"k230yuntai\stm32f1xx_hal_uart.o"
+"k230yuntai\system_stm32f1xx.o"
+"k230yuntai\oled.o"
+--strict --scatter "K230YUNTAI\K230YUNTAI.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "K230YUNTAI.map" -o K230YUNTAI\K230YUNTAI.axf
